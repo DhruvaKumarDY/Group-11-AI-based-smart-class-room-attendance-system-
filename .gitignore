@@ -1,0 +1,35 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+*.tmp
+
+# Environment secrets
+.env
+.env.*
+
+# Database files and student records
+*.db
+*.sqlite
+*.sqlite3
+
+# Old backup scripts
+*backup*.py
+*before_v*.py
+
+# Unused OpenCV Zoo repository
+opencv_zoo/
+dataset/
+embeddings/
